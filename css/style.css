@@ -1,0 +1,46 @@
+/* Custom Styles */
+
+.hero-section {
+    /* 1. Background Image ကို သတ်မှတ်ခြင်း */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('../image/coverbook.png');
+    
+    /* 2. Image ကို section တစ်ခုလုံး ပြည့်အောင်ထားခြင်း */
+    background-size: cover;
+    
+    /* 3. Image ကို အလယ်မှာထားခြင်း */
+    background-position: center;
+}
+
+.nav-tab {
+    display: inline-block;
+    padding: 1rem 0.5rem;
+    color: #6c757d; /* gray-500 */
+    text-decoration: none;
+    border-bottom: 3px solid transparent;
+}
+
+.nav-tab:hover {
+    color: #000;
+}
+
+.nav-tab.active {
+    border-bottom-color: #000;
+    color: #000;
+    font-weight: 600;
+}
+
+.book-card img {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.book-card:hover img {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.box-card{
+    width:70px;
+    height:100px;
+    margin-bottom:-3px;
+}
+
